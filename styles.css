@@ -1,0 +1,21 @@
+html, body { margin: 0; height: 100%; background: #000; color: #bbb; font: 13px/1.5 ui-monospace, Menlo, Consolas, monospace; }
+[hidden] { display: none !important; }
+
+#start { max-width: 420px; margin: 0 auto; min-height: 100%; box-sizing: border-box; padding: 24px 16px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+#start h1 { margin: 0; font-size: 15px; font-weight: 500; color: #fff; letter-spacing: .04em; }
+#start p { margin: 0; color: #777; }
+input[type=file] { color: #bbb; font: inherit; width: 100%; }
+input[type=file]::file-selector-button { font: inherit; background: #000; color: #fff; border: 1px solid #555; padding: 9px 12px; margin-right: 10px; cursor: pointer; }
+input[type=text] { font: inherit; color: #fff; background: #000; border: 1px solid #444; padding: 10px 12px; width: 100%; box-sizing: border-box; }
+button { font: inherit; background: #000; color: #fff; border: 1px solid #666; padding: 10px 14px; cursor: pointer; }
+button:disabled { opacity: .35; cursor: not-allowed; }
+button:focus-visible, input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#err { color: #ff8a7a; min-height: 1.4em; overflow-wrap: anywhere; }
+#err[data-state="success"] { color: #a8c9a8; }
+#err[data-state="loading"] { color: #aaa; }
+#thumb { max-width: 100%; max-height: 160px; object-fit: contain; align-self: flex-start; border: 1px solid #333; }
+
+#wallpaper { position: fixed; inset: 0; width: 100%; height: 100%; display: block; background: #000; touch-action: none; }
+
+#new { position: fixed; left: 12px; top: 12px; z-index: 5; padding: 6px 10px; font-size: 12px; color: #888; border-color: #333; }
+#new:hover, #new:focus-visible { color: #fff; border-color: #888; }

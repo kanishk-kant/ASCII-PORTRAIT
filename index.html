@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Living ASCII Portrait</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-caption="">
+  <main id="start" hidden>
+    <h1>ASCII PORTRAIT</h1>
+    <p>To autoplay, place an image named photo.jpg, photo.png, photo.heic, photo.webp, etc. beside this page. Otherwise choose an image below. Your photo stays on your device; HEIC and TIFF conversion may need an internet connection.</p>
+    <input id="file" type="file" accept="image/*,.jpg,.jpeg,.jpe,.jfif,.png,.webp,.gif,.bmp,.tif,.tiff,.avif,.heic,.heif,.heics,.heifs,.svg" aria-label="Choose a photo" />
+    <img id="thumb" alt="" hidden />
+    <input id="caption" type="text" maxlength="60" placeholder="Message under the portrait (optional)" aria-label="Message under the portrait" />
+    <button id="go" type="button" disabled>Make portrait</button>
+    <div id="err" role="status" aria-live="polite"></div>
+  </main>
+
+  <canvas id="wallpaper" hidden></canvas>
+
+  <button id="new" type="button" hidden>new photo</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
